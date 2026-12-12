@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="CodeForensics analyses historical Codeforces and LeetCode submissions and completed contests to find recurring mistakes, performance patterns and personalised improvement opportunities.">
+  <title>CodeForensics | Turn Mistakes Into Mastery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="app">
+    <aside class="sidebar" id="sidebar" aria-label="Primary navigation">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">CF</span>
+        <span class="brand-text">
+          <span class="brand-name">CodeForensics</span>
+          <span class="brand-tagline">Turn Mistakes Into Mastery</span>
+        </span>
+      </div>
+
+      <nav>
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#overview" data-view="overview">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg>
+            <span class="nav-label">Overview</span></a></li>
+          <li><a class="nav-link" href="#submissions" data-view="submissions">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>
+            <span class="nav-label">Submission History</span></a></li>
+          <li><a class="nav-link" href="#forensics" data-view="forensics">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg>
+            <span class="nav-label">Mistake Forensics</span></a></li>
+          <li><a class="nav-link" href="#contests" data-view="contests">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18"/><path d="m7 14 4-4 3 3 6-6"/></svg>
+            <span class="nav-label">Contest Analytics</span></a></li>
+          <li><a class="nav-link" href="#difficulty" data-view="difficulty">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20v-4M10 20v-8M15 20V8M20 20V4"/></svg>
+            <span class="nav-label">Difficulty Analysis</span></a></li>
+          <li><a class="nav-link" href="#pressure" data-view="pressure">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M10 2h4"/></svg>
+            <span class="nav-label">Time-Pressure Analysis</span></a></li>
+          <li><a class="nav-link" href="#report" data-view="report">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>
+            <span class="nav-label">Improvement Report</span></a></li>
+        </ul>
+      </nav>
+
+      <div class="sidebar-foot">
+        <p class="nav-label">Analyses historical submissions and completed contests only. No live contest assistance.</p>
+      </div>
+    </aside>
+
+    <div class="overlay" id="overlay" hidden></div>
+
+    <div class="main-col">
+      <header class="topbar">
+        <button type="button" class="icon-btn" id="sidebar-toggle" aria-label="Toggle navigation" aria-controls="sidebar" aria-expanded="true">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+
+        <form id="analyze-form" class="analyze-form" novalidate>
+          <label for="handle-input" class="sr-only">Codeforces handle</label>
+          <div class="input-wrap">
+            <span class="input-prefix" aria-hidden="true">CF</span>
+            <input id="handle-input" name="handle" type="text" autocomplete="off" spellcheck="false"
+                   placeholder="Codeforces handle" maxlength="24" aria-describedby="handle-error">
+          </div>
+          <div class="input-wrap"><span class="input-prefix">LC</span><input id="lc" placeholder="LeetCode username" aria-label="LeetCode username" maxlength="50" autocomplete="off"></div>
+          <button type="submit" class="btn btn-primary" id="analyze-btn">Analyse Profile</button>
+        </form>
+
+        <span id="source-badge" class="source-badge" data-source="none">No data loaded</span>
+      </header>
+
+      <p id="handle-error" class="form-error" role="alert" hidden></p>
+<main id="main" tabindex="-1" aria-live="polite"></main></div></div>
+<script src="script.js"></script></body></html>
